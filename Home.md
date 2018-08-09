@@ -1,2 +1,3 @@
-Welcome to the dimensionr.github.io wiki!
-==
+¡Bienvenido a la wiki de dimensionr.github.io!
+===
+#  ¿Qué es Dimension R Group?
